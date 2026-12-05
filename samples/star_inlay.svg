@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80mm" height="80mm" viewBox="0 0 80 80">
+  <!-- 4-point star with a star-shaped hole: exercises curves, fill-rule and
+       hole handling in the SVG -> laser/inlay pipeline. -->
+  <path fill="#000" fill-rule="evenodd"
+        d="M40 2 C44 24 56 36 78 40 C56 44 44 56 40 78 C36 56 24 44 2 40 C24 36 36 24 40 2 Z
+           M40 24 C42 34 46 38 56 40 C46 42 42 46 40 56 C38 46 34 42 24 40 C34 38 38 34 40 24 Z"/>
+</svg>

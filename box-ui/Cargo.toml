@@ -1,0 +1,13 @@
+[package]
+name = "box-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+box-core = { path = "../box-core" }
+
+# Bevy 0.14 + bevy_egui 0.28 are a matched pair (see workspace manifest).
+bevy = { workspace = true }
+bevy_egui = { workspace = true }
+rfd = { workspace = true }

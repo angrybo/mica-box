@@ -1,0 +1,26 @@
+[package]
+name = "box-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+# HARD RULE: this crate is pure Rust geometry. It must never depend on
+# bevy / egui / rfd. Everything here is headless and unit-testable.
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+# 2D polygon boolean + offset (laser kerf / 3D-print inlay clearance)
+i_overlay = { workspace = true }
+# SVG parsing + Bezier flattening
+usvg = { workspace = true }
+lyon_geom = { workspace = true }
+# Polygon offset for kerf / inlay clearance
+clipper2-rust = { workspace = true }
+
+# 3D CSG: pure-Rust Manifold port (no C++ toolchain / CMake at build time)
+manifold-rust = { workspace = true }
+
+# Export: LightBurn XML, SVG, STL, ZIP
+quick-xml = { workspace = true }
+zip = { workspace = true }
